@@ -1,5 +1,7 @@
 # 北海道情報大学　システム制御実習室
 
+このWikiは、GitHubアカウントを持っている方なら誰でも編集できますので編集してください。
+
 よくある質問の回答は[こちら](FAQ)。
 
 要望などがありましたら[Issues](https://github.com/jtLabHIU/sysctrl/issues)に立ててください。
