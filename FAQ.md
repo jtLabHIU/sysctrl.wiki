@@ -7,7 +7,7 @@
 統合認証通してください。[https://idp.do-johodai.ac.jp/apresia/login-page](https://idp.do-johodai.ac.jp/apresia/login-page)です。
 
 ## Java使えますか？　バージョンは何ですか？
-OracleのJDK1.8が入っています。コマンドプロンプトから普通にjavacできます。[おすすめ環境まとめておきました]()。
+OracleのJDK1.8が入っています。コマンドプロンプトから普通にjavacできます。[おすすめ環境まとめておきました](Java環境推奨利用手順)。
 
 ## Adobeのソフトがなんか管理者権限を要求してきます
 管理者権限があってもうまくいかないんすよ。無視してOKです。
