@@ -20,3 +20,7 @@ OracleのJDK1.8が入っています。コマンドプロンプトから普通�
 
 ## LANケーブルのコネクタの爪が折れています
 時空の彼方から現れた猿の仕業です。定期的にメンテナンスはしていますが、基本的に猿の所業はどうしようもないので、あきらめてください。
+
+## HiTechnic MiniScopeが動作しません
+- まず、[NI-VISAの最新ドライバ](https://www.ni.com/ja-jp/support/downloads/drivers/download/packaged.ni-visa.305862.html)をインストールしてください。その際、自動更新にするとウザいので、必ず自動更新しない設定にしてください。
+- HiTechnic社製品のサポートは、Modern Robotics社に移管されました。ドライバやマニュアルは[MiniScope](https://modernroboticsinc.com/product/hitechnic-miniscope/)のページ最下部からダウンロードしてください。他HiTechinc社製品も同様です。
