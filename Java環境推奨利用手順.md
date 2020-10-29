@@ -1,6 +1,8 @@
 # システム制御実習室Java環境の推奨利用手順
 (もちろん秀丸もEclipseも使えます)
 
+※最新のVSCodeでJava Extension Packを利用するには、[OpenJDK 11](https://developers.redhat.com/products/openjdk/download)以上のインストールが必要です。
+
 ## 最初の一回のみ
 
 - Zドライブ（または自PCの任意の場所）に講義用フォルダを作成する
