@@ -3,7 +3,7 @@
 
 ## 最初の一回のみ
 
-- Zドライブに講義用フォルダを作成する
+- Zドライブ（または自PCの任意の場所）に講義用フォルダを作成する
 - デスクトップの「`Visual Studio Code`」ショートカットを起動
 - `[Ctrl]+[Shift]+[X]`キーで「Extensions」サイドバーを開く
 - 「EXTENSIONS」サイドバー上部「`Search Extensions in ...`」に「`Japanese`」ぐらい入力して、出てきた「Japanese Language Pack for Visual Studio Code」の「`Install`」ボタンを押す
