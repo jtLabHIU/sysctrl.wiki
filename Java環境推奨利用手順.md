@@ -1,7 +1,7 @@
 # システム制御実習室Java環境の推奨利用手順
 (もちろん秀丸もEclipseも使えます)
 
-※最新のVSCodeでJava Extension Packを利用するには、[OpenJDK 11](https://developers.redhat.com/products/openjdk/download)以上のインストールが必要です。
+※最新のVSCodeでJava Extension Packを利用するには、[OpenJDK 11](https://developers.redhat.com/products/openjdk/download)以上のインストールが必要です。銀PC(HP)は標準で利用可能です。
 
 ## 最初の一回のみ
 
@@ -35,5 +35,5 @@
 - 「`system[TAB].out.pri[TAB]`」ぐらいで基本部分が書けるのでカッコの中を`"Hello World"`にする
 - mainメソッド上部に「Run | Debug」というリンクが自動的に表示されるので、「`Run`」を押す
   - Java Language Serverが起動していないと使えないので、ちょっとリンクの表示までに時間がかかる場合もあり
-  - コンテキストメニュー（右クリック）からも可能
+  - エディタ右上の▶再生ボタンやコンテキストメニュー（右クリック）からも可能
 - 画面下部に「Java Process Console」が開いて実行される
